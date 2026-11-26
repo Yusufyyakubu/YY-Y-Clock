@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YY&amp;Y Clock</title>
+  <link rel="manifest" href="./manifest.json">
+  <meta name="theme-color" content="#070b12">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Grotesk:wght@700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <div class="ambient-aura"></div>
+
+  <button class="toggle-btn" id="themeToggle">
+    <i class="fa-solid fa-sun"></i>
+    <span>Light Mode</span>
+  </button>
+
+  <div class="clock-container">
+    <div class="watch-bezel-assembly">
+      <div class="bezel-ring"></div>
+
+      <div class="clock">
+        <div class="ticks" id="ticks"></div>
+
+        <div class="dial-brand">YY<span>&amp;</span>Y</div>
+
+        <div class="sub-dial left-dial">
+          <div class="sub-needle" id="subNeedle24"></div>
+          <div class="sub-pin"></div>
+          <span class="sub-label">24H</span>
+        </div>
+
+        <div class="sub-dial right-dial">
+          <div class="sub-needle" id="subNeedleMs"></div>
+          <div class="sub-pin"></div>
+          <span class="sub-label">1/10S</span>
+        </div>
+
+        <div class="needle hour"></div>
+        <div class="needle minute"></div>
+        <div class="needle second"></div>
+        <div class="center-point"></div>
+      </div>
+    </div>
+
+    <div class="time" id="timeDisplay">12:00 <span class="ampm">PM</span></div>
+    <div class="date" id="dateDisplay">Monday, Nov <span class="circle">23</span></div>
+  </div>
+
+  <script src="./script.js"></script>
+  <script>if("serviceWorker"in navigator){navigator.serviceWorker.register("./sw.js")}</script>
+</body>
+
+</html>
